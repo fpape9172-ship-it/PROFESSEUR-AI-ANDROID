@@ -1,0 +1,6 @@
+{
+  "name": "PROFESSEUR AI",
+  "description": "Assistant pédagogique intelligent en français et wolof pour les mathématiques, l'aide aux devoirs, l'analyse d'images et la rédaction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

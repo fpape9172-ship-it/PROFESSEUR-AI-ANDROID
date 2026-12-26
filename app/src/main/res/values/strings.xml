@@ -1,0 +1,129 @@
+<resources>
+    <string name="app_name">PROFESSEUR AI</string>
+    <string name="app_tagline">Nanga def ! Votre tuteur intelligent en français et en wolof.</string>
+    <string name="app_subtitle">Mathématiques, devoirs, analyse de photos et rédaction sans compte requis.</string>
+
+    <string name="guest_mode_badge">Mode invité</string>
+    <string name="composer_placeholder">Posez une question en français ou wolof…</string>
+    <string name="composer_placeholder_with_image">Décrivez ce que vous voulez analyser…</string>
+    <string name="action_send">Envoyer</string>
+    <string name="action_stop">Arrêter</string>
+    <string name="action_attach">Joindre une photo</string>
+    <string name="action_math_bar">Clavier mathématique</string>
+    <string name="action_new_chat">Nouvelle conversation</string>
+    <string name="action_clear_chat">Effacer la conversation</string>
+    <string name="action_open_history">Ouvrir l’historique</string>
+    <string name="action_security_info">Sécurité et mode invité</string>
+    <string name="action_copy">Copier</string>
+    <string name="action_copied">Copié dans le presse-papiers</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_confirm_clear">Effacer</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_remove_image">Retirer l’image</string>
+
+    <string name="history_title">Historique</string>
+    <string name="history_empty">Aucune conversation enregistrée.</string>
+    <string name="history_search_hint">Rechercher une conversation…</string>
+    <string name="history_clear_all">Tout effacer</string>
+    <string name="history_delete_title">Supprimer la conversation ?</string>
+    <string name="history_delete_message">Cette conversation et tous ses messages seront définitivement supprimés de cet appareil.</string>
+    <string name="history_clear_all_title">Effacer tout l’historique ?</string>
+    <string name="history_clear_all_message">Toutes les conversations enregistrées sur cet appareil seront supprimées.</string>
+    <string name="chat_clear_title">Effacer cette conversation ?</string>
+    <string name="chat_clear_message">Les messages de la conversation actuelle seront supprimés. Vous pourrez continuer à poser de nouvelles questions.</string>
+
+    <string name="attach_sheet_title">Analyser un document ou un exercice</string>
+    <string name="attach_camera_title">Appareil photo</string>
+    <string name="attach_camera_desc">Photographier un exercice, un cahier ou un tableau</string>
+    <string name="attach_gallery_title">Galerie photo</string>
+    <string name="attach_gallery_desc">Choisir une image existante sur votre téléphone</string>
+    <string name="camera_permission_denied">L’autorisation appareil photo est nécessaire pour prendre une photo. Vous pouvez utiliser la galerie.</string>
+    <string name="camera_launch_error">Impossible d’ouvrir l’appareil photo sur cet appareil.</string>
+    <string name="image_load_error">Impossible de lire cette image. Veuillez en choisir une autre.</string>
+    <string name="image_attached_desc">Image jointe à analyser</string>
+    <string name="image_default_prompt">Analyse cette image en détail et explique la solution étape par étape.</string>
+
+    <string name="mode_general">Général</string>
+    <string name="mode_maths">Maths</string>
+    <string name="mode_devoirs">Devoirs</string>
+    <string name="mode_wolof">FR ↔ Wolof</string>
+    <string name="mode_redaction">Rédaction</string>
+    <string name="mode_pro_tech">Métiers Pro</string>
+
+    <string name="starter_math_title">Résoudre une équation</string>
+    <string name="starter_math_subtitle">Étapes claires avec ×, ÷, √ et fractions</string>
+    <string name="starter_math_prompt">Résous étape par étape : 2x² - 8x + 6 = 0 et vérifie les racines.</string>
+
+    <string name="starter_homework_title">Aide aux devoirs</string>
+    <string name="starter_homework_subtitle">Expliquer une notion ou un exercice</string>
+    <string name="starter_homework_prompt">Explique-moi simplement le théorème de Pythagore avec un exemple concret et un schéma mental.</string>
+
+    <string name="starter_wolof_title">Français ↔ Wolof</string>
+    <string name="starter_wolof_subtitle">Traduire et comprendre en contexte</string>
+    <string name="starter_wolof_prompt">Naka nga mën a tëral ab waxtaan ci wolof ngir nuyoo ak jàngale ? Traduis ensuite en français.</string>
+
+    <string name="starter_writing_title">Rédaction et résumé</string>
+    <string name="starter_writing_subtitle">Corriger, structurer ou résumer un texte</string>
+    <string name="starter_writing_prompt">Aide-moi à rédiger une introduction claire et élégante sur l’importance de l’éducation numérique en Afrique.</string>
+
+    <string name="status_thinking">Réflexion en cours…</string>
+    <string name="status_analyzing_image">Analyse de l’image en cours…</string>
+    <string name="label_you">Vous</string>
+    <string name="label_professor">Professeur AI</string>
+    <string name="label_equation">Formule</string>
+    <string name="label_code">Code</string>
+
+    <string name="security_sheet_title">Confidentialité et sécurité</string>
+    <string name="security_guest_title">Accès direct en mode invité</string>
+    <string name="security_guest_body">Aucun compte ni création de profil requis. Vos conversations sont stockées uniquement en local sur votre téléphone.</string>
+    <string name="security_ai_title">Firebase AI Logic (Gemini)</string>
+    <string name="security_ai_body">Aucune clé API Gemini personnelle n’est demandée ni enregistrée dans l’application.</string>
+    <string name="security_appcheck_title">Protection Firebase App Check</string>
+    <string name="security_appcheck_release">Variante Release : protégée par reCAPTCHA Enterprise. Aucun jeton Debug inclus.</string>
+    <string name="security_appcheck_debug">Variante Debug : environnement de développement isolé de la version Release.</string>
+    <string name="security_honesty_title">Fiabilité pédagogique</string>
+    <string name="security_honesty_body">Professeur AI signale ses incertitudes lorsqu’une image est floue ou qu’une information mérite vérification.</string>
+
+    <string name="error_no_internet">Aucune connexion Internet détectée. Vérifiez le Wi-Fi ou les données mobiles puis réessayez.</string>
+    <string name="error_app_check">Échec de la vérification de sécurité Firebase App Check (HTTP 403). Vérifiez la configuration reCAPTCHA Enterprise et Firebase AI Logic dans la console Google.</string>
+    <string name="error_quota">Service temporairement saturé (limite de requêtes atteinte). Patientez quelques instants puis réessayez.</string>
+    <string name="error_timeout">La réponse prend trop de temps. Vérifiez votre connexion ou simplifiez la question puis réessayez.</string>
+    <string name="error_empty_response">Le modèle a renvoyé une réponse vide. Veuillez reformuler votre question.</string>
+    <string name="error_image_too_large">L’image est trop volumineuse pour l’envoi. Choisissez une photo plus légère.</string>
+    <string name="error_bad_request">La requête n’a pas pu être traitée (HTTP 400). Vérifiez votre message ou l’image jointe.</string>
+    <string name="error_generic">Impossible de joindre Professeur AI pour le moment. Vérifiez votre connexion et réessayez.</string>
+
+    <string name="cd_emblem">Emblème Professeur AI</string>
+    <string name="cd_brand_icon">Logo Professeur AI</string>
+    <string name="cd_send_message">Envoyer la question</string>
+    <string name="cd_stop_generation">Arrêter la génération</string>
+    <string name="cd_new_chat">Démarrer une nouvelle conversation</string>
+    <string name="cd_clear_chat">Effacer la conversation actuelle</string>
+    <string name="cd_attach_photo">Joindre une photo depuis la caméra ou la galerie</string>
+    <string name="cd_toggle_math">Afficher ou masquer les symboles mathématiques</string>
+    <string name="cd_open_drawer">Ouvrir la liste des conversations</string>
+    <string name="cd_delete_conversation">Supprimer cette conversation</string>
+
+    <string name="attach_doc_title">Document PDF ou Code</string>
+    <string name="attach_doc_desc">Importer un PDF (≤ 18 Mo) ou un fichier texte / code</string>
+    <string name="doc_load_error">Impossible de lire ce fichier. Choisissez un PDF (≤ 18 Mo) ou un fichier texte.</string>
+    <string name="mic_permission_denied">L’autorisation microphone est nécessaire pour la dictée vocale.</string>
+    <string name="status_searching_web">Recherche Web en temps réel…</string>
+    <string name="status_listening">Écoute en cours…</string>
+    <string name="label_sources">Sources vérifiées</string>
+
+    <string name="cd_mic_dictate">Dicter une question au microphone</string>
+    <string name="cd_speak_answer">Lire la réponse à voix haute</string>
+    <string name="cd_stop_speak">Arrêter la lecture vocale</string>
+    <string name="cd_save_favorite">Enregistrer dans les favoris</string>
+    <string name="cd_web_search_toggle">Activer ou désactiver la recherche Web en direct</string>
+    <string name="cd_back">Retour</string>
+
+    <string name="tab_chat">Chat</string>
+    <string name="tab_studios">Studios</string>
+    <string name="tab_studies">Études</string>
+    <string name="tab_archives">Archives</string>
+    <string name="tab_profile">Profil</string>
+</resources>
